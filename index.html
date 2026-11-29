@@ -1,513 +1,402 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Siddanshu Talesara - Unity Game Developer portfolio featuring multiplayer, mixed reality, Skillz, AR, Kinect and interactive Unity projects." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Siddanshu Talesara — Unity Game Developer with 2.7+ years of experience in mobile games, multiplayer, AR/MR and interactive systems.">
+  <meta name="theme-color" content="#10141b">
   <title>Siddanshu Talesara | Unity Game Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="script.js" defer></script>
 </head>
-<body>  
 
-  <div class="site-bg" aria-hidden="true">
-    <div class="grid-bg"></div>
-    <span class="orb orb-a"></span>
-    <span class="orb orb-b"></span>
-    <span class="orb orb-c"></span>
-  </div>
-
+<body><a class="skip" href="#main">Skip to content</a>
   <header>
-    <nav class="navbar">
-      <a href="#home" class="logo">Siddanshu Talesara<span></span></a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <button class="menu-icon" id="menuIcon" aria-label="Open menu">
-        <i class="fa-solid fa-bars"></i>
-      </button>
+    <nav class="wrap nav"><a class="brand" href="#home"><span class="mark">ST<span>.</span></span><span>Siddanshu
+          Talesara<small>UNITY GAME DEVELOPER</small></span></a><button id="menuIcon" aria-label="Toggle navigation"
+        aria-expanded="false" aria-controls="navLinks">☰</button>
+      <div id="navLinks"><a href="#projects">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a
+          href="#experience">Experience</a><a href="#education">Education</a><a class="nav-contact"
+          href="#contact">Contact ↗</a></div>
     </nav>
   </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> SIDDANSHU TALESARA • UNITY GAME DEVELOPER</p>
-
-        <h1>Building games.<br><em>Creating interaction.</em></h1>
-
-        <h2><span id="typingText"></span><span class="cursor">|</span></h2>
-
-        <p class="hero-description">
-          Unity Game Developer focused on gameplay systems, multiplayer, Mixed Reality,Virtual Reality
-          mobile games and real-time interactive experiences. I enjoy turning ideas into
-          responsive gameplay, reusable systems and polished player interactions.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn primary-btn">
-            <i class="fa-solid fa-gamepad"></i> Explore Projects
-          </a>
-          <a href="mailto:siddanshutalesara439@gmail.com" class="btn ghost-btn">
-            <i class="fa-solid fa-envelope"></i> Contact Me
-          </a>
-        </div>
-
-        <div class="tech-row">
-          <span>Unity</span>
-          <span>C#</span>
-          <span>Multiplayer</span>
-          <span>AR / MR / VR</span>
-          <span>Roblox</span>
-          <span>Skillz</span>
-        </div>
+  <main id="main">
+    <section id="home" class="wrap hero">
+      <div>
+        <div class="availability"><span></span> OPEN TO OPPORTUNITIES</div>
+        <p class="kicker">UNITY / C# / INTERACTIVE SYSTEMS</p>
+        <h1>Building games.<br><em>Engineering<br>experiences.</em></h1>
+        <p class="role">Siddanshu Talesara <span>—</span> Unity Game Developer</p>
+        <p class="intro">I build responsive gameplay, reusable systems and immersive interactive experiences across
+          mobile, PC and WebGL. With <strong>2.7+ years of experience</strong>, I bring game concepts to life through
+          C#, Unity and real-time technology.</p>
+        <p class="typing"><span class="prompt">&gt; </span><span id="typingText">Gameplay Systems</span><span
+            class="cursor">_</span></p>
+        <div class="actions"><a class="button primary" href="#projects">Explore my work ↘</a><a class="button secondary"
+            href="mailto:siddanshutalesara439@gmail.com">Get in touch ↗</a></div>
       </div>
-
-      <div class="hero-showcase">
-        <div class="profile-card glass">
-          <div class="photo-box">
-            <img src="assets/profile.jpg" alt="Siddanshu Talesara" id="profilePhoto">
-            <div class="photo-fallback" id="photoFallback">ST</div>
-          </div>
-
-          <div class="profile-bottom">
-            <div>
-              <span class="small-label">CURRENT FOCUS</span>
-              <h3>Gameplay & Interactive Systems</h3>
-            </div>
-
-            <div class="mini-stats">
-              <div><strong>Unity</strong><span>2D/3D</span></div>
-              <div><strong>AR/MR/VR</strong><span>Spatial</span></div>
-              <div><strong>Multiplayer</strong><span>Game Systems</span></div>
-            </div>
-          </div>
+      <aside class="hero-visual">
+        <div class="visual-top"><span>DEVELOPER PROFILE</span><span>01 / 01</span></div>
+        <div class="portrait">
+          <div id="photoFallback" class="monogram">ST<span>.</span></div><img id="profilePhoto" src="assets/profile.jpg"
+            alt="Siddanshu Talesara" hidden>
         </div>
-
-        <div class="float-tag tag-unity"><i class="fa-brands fa-unity"></i> Unity</div>
-        <div class="float-tag tag-mr"><i class="fa-solid fa-cubes"></i> Mixed Reality / Virtual Reality</div>
-        <div class="float-tag tag-net"><i class="fa-solid fa-network-wired"></i> Multiplayer</div>
-      </div>
+        <div class="visual-bottom">
+          <div><strong>Gameplay. Systems. Interaction.</strong><small>INDIA · OPEN TO RELOCATION</small></div><span
+            class="signal">✳</span>
+        </div>
+      </aside>
     </section>
-
-    <section class="section reveal" id="about">
-      <div class="section-head split">
-        <div>
-          <p class="section-kicker">ABOUT ME</p>
-          <h2>Gameplay-first developer with a broad technical range.</h2>
-        </div>
-        <p>
-          My projects include professional mobile games, Kinect interaction, Mixed Reality,
-          multiplayer gameplay, Skillz tournament gameplay, Roblox and physical interactive installations.
-        </p>
-      </div>
-
-      <div class="about-bento">
-        <article class="info-module large">
-          <span class="module-number">01</span>
-          <div>
-            <h3>Gameplay Engineering</h3>
-            <p>
-              Player controllers, game states, physics, collision systems, objectives,
-              scoring, progression, UI flow and reusable gameplay architecture.
-            </p>
-          </div>
-        </article>
-
-        <article class="info-module">
-          <span class="module-number">02</span>
-          <div>
-            <h3>Real-Time Interaction</h3>
-            <p>UDP communication, coordinate mapping, runtime tracking and event-driven visual systems.</p>
-          </div>
-        </article>
-
-        <article class="info-module">
-          <span class="module-number">03</span>
-          <div>
-            <h3>Production Development</h3>
-            <p>Debugging, optimization, mobile builds, maintainable architecture and platform integration.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section reveal" id="skills">
-      <div class="section-head">
-        <p class="section-kicker">TECHNICAL STACK</p>
-        <h2>Tools I use to build experiences.</h2>
-      </div>
-
-      <div class="skills-grid">
-        <article class="skill-card">
-          <i class="fa-brands fa-unity"></i>
-          <div><h3>Unity & C#</h3><p>2D/3D gameplay, physics, game states, UI and reusable systems.</p></div>
-        </article>
-
-        <article class="skill-card">
-          <i class="fa-solid fa-users"></i>
-          <div><h3>Multiplayer</h3><p>Multiplayer gameplay, player spawning, match flow and synchronized state.</p></div>
-        </article>
-
-        <article class="skill-card">
-          <i class="fa-solid fa-cubes"></i>
-          <div><h3>AR / Mixed Reality</h3><p>Surface detection, spatial placement and 3D object interaction.</p></div>
-        </article>
-
-        <article class="skill-card">
-          <i class="fa-solid fa-satellite-dish"></i>
-          <div><h3>Real-Time Integration</h3><p>UDP communication, coordinates, runtime objects and live events.</p></div>
-        </article>
-
-        <article class="skill-card">
-          <i class="fa-solid fa-wand-magic-sparkles"></i>
-          <div><h3>Visual Systems</h3><p>Particles, trails, URP materials, HLSL concepts and audio feedback.</p></div>
-        </article>
-
-        <article class="skill-card">
-          <i class="fa-solid fa-code"></i>
-          <div><h3>.NET & Backend</h3><p>ASP.NET MVC, .NET Core, REST APIs, Entity Framework and SQL.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section reveal" id="experience">
-      <div class="section-head">
-        <p class="section-kicker">EXPERIENCE</p>
-        <h2>Professional journey.</h2>
-      </div>
-
-      <div class="experience-stack">
-        <article class="experience-card current">
-          <div class="experience-date">Nov 2025 – Present</div>
-          <div class="experience-body">
-            <div class="experience-title">
-              <div>
-                <h3>Game Developer — Unity & Roblox</h3>
-                <h4>Apex Dream Studio • Remote</h4>
-              </div>
-              <span class="live-pill">CURRENT</span>
-            </div>
-            <p>
-              Developing Unity and Roblox projects across gameplay systems, Mixed Reality,
-              professional mobile games, interactive installations, debugging and optimization.
-            </p>
-          </div>
-        </article>
-
-        <article class="experience-card">
-          <div class="experience-date">Aug 2023 – Mar 2024</div>
-          <div class="experience-body">
-            <h3>Game Developer Intern</h3>
-            <h4>3Men Studio • Ahmedabad</h4>
-            <p>Implemented gameplay mechanics, player controls, interactions, UI and reusable Unity systems.</p>
-          </div>
-        </article>
-
-        <article class="experience-card">
-          <div class="experience-date">Apr 2023 – Jul 2023</div>
-          <div class="experience-body">
-            <h3>Software Developer — .NET</h3>
-            <h4>Workart • Bhilwara</h4>
-            <p>Built ASP.NET/C# functionality and optimized SQL/database-backed application workflows.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section reveal" id="projects">
-      <div class="section-head project-head">
-        <div>
-          <p class="section-kicker">SELECTED WORK</p>
-          <h2>Projects that show how I build.</h2>
-        </div>
-
-        <div class="filters">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="professional">Professional</button>
-          <button class="filter-btn" data-filter="personal">Personal</button>
-        </div>
-      </div>
-
-      <div class="projects-bento">
-
-        <article class="project-card project-featured" data-category="professional">
-          <div class="project-art voxel-art">
-            <i class="fa-solid fa-cubes"></i>
-            <span class="art-label">MIXED REALITY</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Professional</span><span>Unity</span><span>ARCore</span></div>
-            <h3>VOXELAr</h3>
-            <p>
-              Mixed Reality voxel-building experience where users detect real-world surfaces,
-              place virtual blocks into their environment, construct voxel structures and manipulate
-              objects using move, rotate, scale, customize and delete interactions.
-            </p>
-            <ul>
-              <li>Real-world surface detection</li>
-              <li>Voxel construction and editing</li>
-              <li>Spatial 3D manipulation</li>
-            </ul>
-            <a href="https://drive.google.com/file/d/1f23H3J3b3igznItSeJOfQNVsYryMorV5/view?usp=drive_link" target="_blank" class="project-link">
-              Watch Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="professional">
-          <div class="project-art fruity-art">
-            <i class="fa-solid fa-person-running"></i>
-            <span class="art-label">KINECT GAME</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Professional</span><span>Kinect</span><span>Unity</span></div>
-            <h3>FruityNinza</h3>
-            <p>
-              Professional Kinect motion-controlled arcade game where physical hand/body
-              movement is converted into real-time fruit slicing inside Unity.
-            </p>
-            <a href="https://drive.google.com/file/d/1G7JBMQSdJ0bhtq_05dIejKoqrbO8m0ng/view?usp=drive_link" target="_blank" class="project-link">
-              Watch Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="professional">
-          <div class="project-art wall-art">
-            <i class="fa-solid fa-burst"></i>
-            <span class="art-label">HYPER CASUAL</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Professional</span><span>Mobile</span><span>Physics</span></div>
-            <h3>Wall Breaker</h3>
-            <p>
-              Professional hyper-casual mobile game with simple controls, physics-based wall
-              destruction, satisfying impact feedback and fast level progression.
-            </p>
-            <a href="https://drive.google.com/file/d/18a6AMgr84HAkqIAvud3m6e-WrJlEwxxv/view?usp=drive_link" target="_blank" class="project-link">
-              Watch Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="personal">
-          <div class="project-art capture-art">
-            <i class="fa-solid fa-flag"></i>
-            <span class="art-label">MULTIPLAYER</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Personal</span><span>Multiplayer</span><span>C#</span></div>
-            <h3>Capture the Flag</h3>
-            <p>
-              Multiplayer competitive game with team spawning, flag pickup/carry/return,
-              scoring, respawn and synchronized match-state logic.
-            </p>
-            <a href="https://drive.google.com/file/d/1i6t7ZEmsqEPaw3LO_qmC46OcObcABt2P/view?usp=drive_link" target="_blank" class="project-link">
-              Watch Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="professional">
-          <div class="project-art drop-art">
-            <i class="fa-solid fa-circle-down"></i>
-            <span class="art-label">SKILLZ TOURNAMENT</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Professional</span><span>Skillz</span><span>Mobile</span></div>
-            <h3>Dropping Ball</h3>
-            <p>
-              Skill-based competitive arcade game integrated with Skillz, focused on timing,
-              score optimization, mobile responsiveness and tournament gameplay.
-            </p>
-            <a href="https://drive.google.com/file/d/1KOb9QEu2NuwMNuRHtmt6YOma4oyZvvL1/view?usp=drive_link" target="_blank" class="project-link">
-              Watch Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-       <article class="project-card" data-category="personal">
-    <div class="project-art sokoban-art">
-        <i class="fa-solid fa-boxes-stacked"></i>
-        <span class="art-label">PUZZLE ADVENTURE</span>
+    <div class="wrap metrics">
+      <div><strong>2.7+</strong><span>Years of experience</span></div>
+      <div><strong>16</strong><span>Selected projects</span></div>
+      <div><strong>4</strong><span>Target platforms</span></div>
+      <div><strong>2D / 3D</strong><span>Game development</span></div>
     </div>
-
-    <div class="project-content">
-        <div class="project-tags">
-            <span>Personal</span>
-            <span>Unity</span>
-            <span>Mobile Game</span>
-        </div>
-
-        <h3>Pyramid Pals: Lost Treasures</h3>
-
-        <p>
-            A puzzle adventure game inspired by classic Sokoban mechanics.
-            Navigate through challenging levels, push boxes onto their
-            target positions, plan your moves carefully and explore
-            an Egyptian treasure-themed world.
-        </p>
-
-        <a href="https://siddanshu.itch.io/pyramid-pals"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="project-link">
-            Play Game
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
-    </div>
-</article>
-
-        <article class="project-card project-wide" data-category="professional">
-          <div class="project-art bowling-art">
-            <i class="fa-solid fa-bowling-ball"></i>
-            <span class="art-label">REAL-TIME INSTALLATION</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Professional</span><span>UDP</span><span>Interactive VFX</span></div>
-            <h3>Interactive Bowling Lane Effects</h3>
-            <p>
-              Unity-side visual interaction system for a physical bowling installation.
-              Unity receives lane, ball and coordinate data from an external tracking executable,
-              maps the live data into the scene and drives projected effects across two lanes.
-            </p>
-            <span class="project-link muted-link">Professional Installation</span>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="professional">
-          <div class="project-art dress-art">
-            <i class="fa-solid fa-shirt"></i>
-            <span class="art-label">AR FASHION</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Professional</span><span>AR</span><span>Completed</span></div>
-            <h3>AR Dress Up</h3>
-            <p>
-              Completed AR fashion customization experience with clothing/texture selection,
-              AR visualization and interactive customization feedback.
-            </p>
-            <span class="project-link muted-link">Completed • Video Coming Soon</span>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="professional">
-          <div class="project-art rummy-art">
-            <i class="fa-solid fa-layer-group"></i>
-            <span class="art-label">LIVE MOBILE GAME</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags"><span>Professional</span><span>Card Game</span><span>Live</span></div>
-            <h3>Gin Rummy Club</h3>
-            <p>
-              Contributed to a professional multiplayer card game through gameplay interaction
-              improvements, UI fixes, bug resolution and mobile performance work.
-            </p>
-            <a href="https://play.google.com/store/apps/details?id=com.apexdreamstudio.ginrummyclub" target="_blank" class="project-link">
-              Play Store <i class="fa-brands fa-google-play"></i>
-            </a>
-          </div>
-        </article>
-
+    <section class="wrap section" id="projects">
+      <div class="section-head">
+        <p class="kicker">01 / SELECTED WORK</p>
+        <h2>Games & experiences<span>.</span></h2>
+        <p>Professional productions and independent projects, from mobile puzzles to real-time interactive
+          installations.</p>
+      </div>
+      <div class="tools">
+        <div class="filters" aria-label="Filter projects"><button class="filter-btn active" data-filter="all"
+            aria-pressed="true">All</button><button class="filter-btn" data-filter="professional"
+            aria-pressed="false">Professional</button><button class="filter-btn" data-filter="personal"
+            aria-pressed="false">Personal</button><button class="filter-btn" data-filter="playable"
+            aria-pressed="false">Playable / APK</button><button class="filter-btn" data-filter="interactive"
+            aria-pressed="false">XR / Sensors</button></div><input id="projectSearch" type="search"
+          placeholder="Search projects…" aria-label="Search projects">
+      </div>
+      <p id="projectCount" class="muted" aria-live="polite"></p>
+      <div class="projects">
         <article class="project-card" data-category="personal">
-          <div class="project-art ludo-art">
-            <i class="fa-solid fa-dice"></i>
-            <span class="art-label">BOARD GAME</span>
-          </div>
+          <div class="art art-0"><img src="assets/project-01.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-mug-hot" aria-hidden="true"></i><span>PROJECT 01</span></div>
           <div class="project-content">
-            <div class="project-tags"><span>Personal</span><span>Mobile</span><span>Computer Players</span></div>
+            <div class="tags"><span>Personal</span><span>In development</span><span>Merge puzzle</span></div>
+            <h3>Cozy Merge Café</h3>
+            <p>A merge puzzle prototype in development, exploring customer orders, item producers, board progression,
+              persistence and reusable UI systems.</p>
+            <div class="links"><span class="muted">In development</span></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="personal playable">
+          <div class="art art-1"><img src="assets/project-02.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-boxes-stacked" aria-hidden="true"></i><span>PROJECT 02</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Personal</span><span>Unity</span><span>Mobile Game</span></div>
+            <h3>Pyramid Pals: Lost Treasures</h3>
+            <p>A puzzle adventure game inspired by classic Sokoban mechanics.
+              Navigate through challenging levels, push boxes onto their
+              target positions, plan your moves carefully and explore
+              an Egyptian treasure-themed world.</p>
+            <div class="links"><a class="project-link " href="https://siddanshu.itch.io/pyramid-pals" target="_blank"
+                rel="noopener noreferrer">Play Game <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="personal playable">
+          <div class="art art-2"><img src="assets/project-03.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-dice" aria-hidden="true"></i><span>PROJECT 03</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Personal</span><span>Mobile</span><span>Computer Players</span></div>
             <h3>Ludo</h3>
-            <p>
-              Turn-based Ludo project with dice logic, board paths, player-state management,
-              computer-controlled players and mobile UI.
-            </p>
-            <a href="https://drive.google.com/file/d/12k_mSgiOZlVJ87g0u2SF9sTj2mcOVqam/view?usp=drivesdk" target="_blank" class="project-link">
-              Watch Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
+            <p>Turn-based Ludo project with dice logic, board paths, player-state management,
+              computer-controlled players and mobile UI.</p>
+            <div class="links"><a class="project-link "
+                href="https://drive.google.com/file/d/12k_mSgiOZlVJ87g0u2SF9sTj2mcOVqam/view?usp=drivesdk"
+                target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a><a
+                class="project-link apk"
+                href="https://drive.google.com/file/d/1qr3ZkjOdqlq2Be647craTwUatEU1hoJQ/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer">Download APK <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
-
+        <article class="project-card" data-category="professional interactive">
+          <div class="art art-3"><img src="assets/project-04.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-cubes" aria-hidden="true"></i><span>PROJECT 04</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>Unity</span><span>ARCore</span></div>
+            <h3>VOXELAr</h3>
+            <p>Mixed Reality voxel-building experience where users detect real-world surfaces,
+              place virtual blocks into their environment, construct voxel structures and manipulate
+              objects using move, rotate, scale, customize and delete interactions.</p>
+            <div class="links"><a class="project-link "
+                href="https://drive.google.com/file/d/1f23H3J3b3igznItSeJOfQNVsYryMorV5/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional interactive">
+          <div class="art art-4"><img src="assets/project-05.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-golf-ball-tee" aria-hidden="true"></i><span>PROJECT 05</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>IoT</span><span>IMU</span></div>
+            <h3>Meta Golf</h3>
+            <p>Sensor-driven golf experience integrating IMU input with real-time Unity gameplay.</p>
+            <div class="links"><span class="muted">Demo not provided</span></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional interactive">
+          <div class="art art-5"><img src="assets/project-06.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-bowling-ball" aria-hidden="true"></i><span>PROJECT 06</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>UDP</span><span>Interactive VFX</span></div>
+            <h3>Interactive Bowling Lane Effects</h3>
+            <p>Unity-side visual interaction system for a physical bowling installation.
+              Unity receives lane, ball and coordinate data from an external tracking executable,
+              maps the live data into the scene and drives projected effects across two lanes. Integrated coordinate
+              outputs from an external AI tracking system into responsive Unity effects.</p>
+            <div class="links"><span class="muted">Demo not provided</span></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional">
+          <div class="art art-0"><img src="assets/project-07.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-circle-down" aria-hidden="true"></i><span>PROJECT 07</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>Skillz</span><span>Mobile</span></div>
+            <h3>Dropping Ball</h3>
+            <p>Skill-based competitive arcade game integrated with Skillz, focused on timing,
+              score optimization, mobile responsiveness and tournament gameplay.</p>
+            <div class="links"><a class="project-link "
+                href="https://drive.google.com/file/d/1KOb9QEu2NuwMNuRHtmt6YOma4oyZvvL1/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional playable">
+          <div class="art art-1"><img src="assets/project-08.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-burst" aria-hidden="true"></i><span>PROJECT 08</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>Mobile</span><span>Physics</span></div>
+            <h3>Wall Breaker</h3>
+            <p>Professional hyper-casual mobile game with simple controls, physics-based wall
+              destruction, satisfying impact feedback and fast level progression.</p>
+            <div class="links"><a class="project-link "
+                href="https://drive.google.com/file/d/18a6AMgr84HAkqIAvud3m6e-WrJlEwxxv/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a><a
+                class="project-link apk"
+                href="https://drive.google.com/file/d/1GtOyo4Q4hN0V1FJoQTi6T936wzFqt06Z/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer">Download APK <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional">
+          <div class="art art-2"><img src="assets/project-09.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-gamepad" aria-hidden="true"></i><span>PROJECT 09</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>Mobile</span><span>Integration</span></div>
+            <h3>Game POP</h3>
+            <p>Multi-game platform integration, gameplay systems and shared application flows.</p>
+            <div class="links"><span class="muted">Demo not provided</span></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional">
+          <div class="art art-3"><img src="assets/project-10.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-person-running" aria-hidden="true"></i><span>PROJECT 10</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>Hyper-casual</span></div>
+            <h3>Runner Runner</h3>
+            <p>Hyper-casual endless runner featuring responsive movement and gameplay progression.</p>
+            <div class="links"><span class="muted">Demo not provided</span></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional playable">
+          <div class="art art-4"><img src="assets/project-11.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-layer-group" aria-hidden="true"></i><span>PROJECT 11</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>Card Game</span><span>Live</span></div>
+            <h3>Gin Rummy Club</h3>
+            <p>Contributed to a professional multiplayer card game through gameplay interaction
+              improvements, UI fixes, bug resolution and mobile performance work.</p>
+            <div class="links"><a class="project-link "
+                href="https://play.google.com/store/apps/details?id=com.apexdreamstudio.ginrummyclub" target="_blank"
+                rel="noopener noreferrer">Play Store <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional interactive">
+          <div class="art art-5"><img src="assets/project-12.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-person-running" aria-hidden="true"></i><span>PROJECT 12</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>Kinect</span><span>Unity</span></div>
+            <h3>FruityNinza</h3>
+            <p>Professional Kinect motion-controlled arcade game where physical hand/body
+              movement is converted into real-time fruit slicing inside Unity.</p>
+            <div class="links"><a class="project-link "
+                href="https://drive.google.com/file/d/1G7JBMQSdJ0bhtq_05dIejKoqrbO8m0ng/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="professional interactive">
+          <div class="art art-0"><img src="assets/project-13.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-shirt" aria-hidden="true"></i><span>PROJECT 13</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Professional</span><span>AR</span><span>Completed</span></div>
+            <h3>AR Dress Up</h3>
+            <p>Completed AR fashion customization experience with clothing/texture selection,
+              AR visualization and interactive customization feedback. Experience includes duet multiplayer interaction.
+            </p>
+            <div class="links"><span class="muted">Demo not provided</span></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="personal">
+          <div class="art art-1"><img src="assets/project-14.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-flag" aria-hidden="true"></i><span>PROJECT 14</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Personal</span><span>Multiplayer</span><span>C#</span></div>
+            <h3>Capture the Flag</h3>
+            <p>Multiplayer competitive game with team spawning, flag pickup/carry/return,
+              scoring, respawn and synchronized match-state logic.</p>
+            <div class="links"><a class="project-link "
+                href="https://drive.google.com/file/d/1i6t7ZEmsqEPaw3LO_qmC46OcObcABt2P/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="personal">
+          <div class="art art-2"><img src="assets/project-15.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-crosshairs" aria-hidden="true"></i><span>PROJECT 15</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Personal</span><span>Networking</span><span>FPS</span></div>
+            <h3>LAN Multiplayer FPS</h3>
+            <p>First-person multiplayer prototype using local Wi-Fi networking.</p>
+            <div class="links"><span class="muted">Demo not provided</span></div>
+          </div>
+        </article>
+        <article class="project-card" data-category="personal">
+          <div class="art art-3"><img src="assets/project-16.jpg" alt="" loading="lazy" hidden><i
+              class="fa-solid fa-face-smile" aria-hidden="true"></i><span>PROJECT 16</span></div>
+          <div class="project-content">
+            <div class="tags"><span>Personal</span><span>Prototype</span></div>
+            <h3>Emoji Merge</h3>
+            <p>Personal merge puzzle prototype exploring item combinations and casual gameplay.</p>
+            <div class="links"><span class="muted">Demo not provided</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyState" hidden>No matching projects. Try another filter or search.</p>
+    </section>
+    <section class="wrap section" id="about">
+      <div class="section-head">
+        <p class="kicker">02 / ABOUT</p>
+        <h2>Developer by craft.<br>Curious by nature<span>.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="lead">I am a Unity Game Developer with 2.7+ years of experience building gameplay systems, casual and
+          hyper-casual games, multiplayer experiences and AR/MR applications.</p>
+        <div>
+          <p>My work spans skill-based gaming, mobile UI, sensor-driven gameplay, reusable architecture, cross-platform
+            development and team coordination. I enjoy solving technical problems and turning game concepts into
+            functional experiences.</p>
+          <p>I'm expanding my skills in Python and machine learning to explore AI-assisted game development, procedural
+            content and intelligent gameplay systems.</p>
+        </div>
       </div>
     </section>
-
-    <section class="section reveal" id="education">
+    <section class="wrap section" id="skills">
       <div class="section-head">
-        <p class="section-kicker">EDUCATION</p>
-        <h2>Learning & foundation.</h2>
+        <p class="kicker">03 / TECHNICAL STACK</p>
+        <h2>What I work with<span>.</span></h2>
       </div>
-
-      <div class="education-bento">
-        <article class="edu-card large-edu">
-          <span>2025 – 2027</span>
+      <div class="skill-grid">
+        <article class="skill"><span>01</span>
+          <h3>Gameplay engineering</h3>
+          <p>Unity 2D / 3D · C# · Physics · Animation · UI/UX · Game states · Progression</p>
+        </article>
+        <article class="skill"><span>02</span>
+          <h3>Mobile & cross-platform</h3>
+          <p>Android · iOS · PC · WebGL · Unity 6 · YouTube Playables</p>
+        </article>
+        <article class="skill"><span>03</span>
+          <h3>Multiplayer & networking</h3>
+          <p>TCP / UDP · LAN gameplay · Match flow · Player synchronization</p>
+        </article>
+        <article class="skill"><span>04</span>
+          <h3>Spatial & sensor systems</h3>
+          <p>AR Foundation · ARCore · Kinect · IoT / IMU · OpenXR and XR Interaction Toolkit fundamentals</p>
+        </article>
+        <article class="skill"><span>05</span>
+          <h3>Production & monetization</h3>
+          <p>Skillz SDK · RMG · Debugging · Optimization · Git · Modular architecture</p>
+        </article>
+        <article class="skill"><span>06</span>
+          <h3>AI & additional development</h3>
+          <p>External AI output integration · Python fundamentals · Machine learning (currently learning) · Roblox /
+            Luau · .NET</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="experience">
+      <div class="section-head">
+        <p class="kicker">04 / EXPERIENCE</p>
+        <h2>Professional journey<span>.</span></h2>
+        <p>Gameplay development, collaboration and practical engineering.</p>
+      </div>
+      <div class="timeline">
+        <article><time>Nov 2025 – Oct 2026</time>
+          <div>
+            <h3>Unity Game Developer</h3>
+            <h4>Apex Dream Studio</h4>
+            <p>Gameplay systems, mobile games, Roblox development, SDK integration, debugging, optimization and team
+              coordination.</p>
+          </div>
+        </article>
+        <article><time>Ended Oct 2026</time>
+          <div>
+            <h3>Unity Game Developer</h3>
+            <h4>Capermint Technologies Pvt. Ltd.</h4>
+            <p>Professional Unity development across interactive experiences and real-time gameplay systems.</p>
+          </div>
+        </article>
+        <article><time>Aug 2023 – Mar 2024</time>
+          <div>
+            <h3>Game Developer Intern</h3>
+            <h4>3Men Studio · Ahmedabad</h4>
+            <p>Player controls, gameplay mechanics, UI and reusable Unity systems.</p>
+          </div>
+        </article>
+        <article><time>Apr 2023 – Jul 2023</time>
+          <div>
+            <h3>Software Developer — .NET</h3>
+            <h4>Workart · Bhilwara</h4>
+            <p>ASP.NET/C# functionality and database-backed application workflows.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="education">
+      <div class="section-head">
+        <p class="kicker">05 / EDUCATION</p>
+        <h2>Learning & foundation<span>.</span></h2>
+      </div>
+      <div class="skill-grid education">
+        <article class="skill"><span>2025 – 2027</span>
           <h3>MCA — AR/VR Specialization</h3>
           <p>Lovely Professional University</p>
         </article>
-
-        <article class="edu-card">
-          <span>2022 – 2025</span>
+        <article class="skill"><span>2022 – 2025</span>
           <h3>Bachelor of Computer Applications</h3>
           <p>Vidya Global College, Bhilwara</p>
         </article>
-
-        <article class="edu-card">
-          <span>Aug 2022 – Feb 2023</span>
+        <article class="skill"><span>Aug 2022 – Feb 2023</span>
           <h3>.NET Full Stack Trainee</h3>
           <p>CETPA • ASP.NET • MVC • C# • SQL Server</p>
         </article>
       </div>
     </section>
-
-    <section class="section contact-section reveal" id="contact">
-      <div class="contact-card glass">
-        <div>
-          <p class="section-kicker">LET'S CONNECT</p>
-          <h2>Have a Unity or interactive project in mind?</h2>
+    <section class="wrap section" id="contact">
+      <div class="contact">
+        <p class="kicker">06 / LET'S CONNECT</p>
+        <h2>Let's build something<br>worth playing<span>.</span></h2>
+        <p>Open to Unity game development, multiplayer, AR/MR and interactive technology opportunities.</p>
+        <div class="actions"><a class="button primary" href="mailto:siddanshutalesara439@gmail.com">Email me ↗</a><a
+            class="button secondary" href="https://www.linkedin.com/in/siddanshu-talesara-54b95927a/" target="_blank"
+            rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="tel:+919680613369">Call me</a>
         </div>
-
-        <div class="contact-copy">
-          <p>
-            I am interested in Unity gameplay, multiplayer, AR/Mixed Reality,
-            interactive installations and mobile game opportunities.
-          </p>
-
-          <div class="contact-actions">
-            <a href="mailto:siddanshutalesara439@gmail.com" class="btn primary-btn">
-              <i class="fa-solid fa-envelope"></i> Email Me
-            </a>
-            <a href="https://www.linkedin.com/in/siddanshu-talesara-54b95927a/" target="_blank" class="btn ghost-btn">
-              <i class="fa-brands fa-linkedin"></i> LinkedIn
-            </a>
-          </div>
-        <div class="contact-details">
-  <a href="tel:+919680613369">
-    <i class="fa-solid fa-phone"></i>
-    +91 9680613369
-  </a>
-
-  <span>
-    <i class="fa-solid fa-location-dot"></i>
-    Bhilwara, Rajasthan, India
-  </span>
-</div>
-        </div>
+        <p class="muted">Bhilwara, Rajasthan, India · siddanshutalesara439@gmail.com</p>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div><strong>Siddanshu Talesara</strong><span>Unity Game Developer</span></div>
-    <p>© 2026 Siddanshu Talesara. All Rights Reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer class="wrap"><span>© 2026 Siddanshu Talesara</span><a href="#home">Back to top ↑</a></footer>
 </body>
+
 </html>
